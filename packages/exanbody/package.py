@@ -13,10 +13,10 @@ class Exanbody(CMakePackage):
 
     # Versions
     version("main", branch='main')
-    version("v2.1.0",  tag='v2.1.0')
+    version("v2.1.0",  tag='v2.1.0', preferred=True)
     version("v2.0.9",  tag='v2.0.9')
     version("v2.0.8",  tag='v2.0.8')
-    version("v2.0.7",  tag='v2.0.7', preferred=True)
+    version("v2.0.7",  tag='v2.0.7')
     version("v2.0.6",  tag='v2.0.6')
     version("v2.0.5",  tag='v2.0.5')
     version("v2.0.4",  tag='v2.0.4')
