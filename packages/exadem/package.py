@@ -12,7 +12,7 @@ class Exadem(CMakePackage):
     git = "https://github.com/Collab4exaNBody/exaDEM.git"
 
     version("main", branch='main') 
-    version("1.2.1", tag='v1.2.2', preferred=True)	
+    version("1.2.2", tag='v1.2.2', preferred=True)	
     version("1.2.1", tag='v1.2.1')
     version("1.2.0", tag='v1.2.0')
     version("1.1.6", tag='v1.1.6')
