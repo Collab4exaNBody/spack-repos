@@ -12,7 +12,9 @@ class Hippolbm(CMakePackage):
     git = "https://github.com/Collab4exaNBody/hippoLBM.git"
 
     version("main", branch='main')
-    version("0.3.0", tag='v0.3.0', preferred=True ) 
+    version("0.3.0", tag='v0.3.2', preferred=True ) 
+    version("0.3.0", tag='v0.3.1') 
+    version("0.3.0", tag='v0.3.0') 	
     version("0.1.0", tag='v0.1.0') 
 
     variant("cuda", default=False, description="Support for GPU")
@@ -24,6 +26,8 @@ class Hippolbm(CMakePackage):
 	
 # main
     depends_on("onika@main", when="@main")
+    depends_on("onika@v1.1.0", when="@0.3.2")
+    depends_on("onika@v1.1.0", when="@0.3.1")
     depends_on("onika@v1.1.0", when="@0.3.0")
     depends_on("onika@v1.0.4", when="@0.1.0")
     build_system("cmake", default="cmake")
