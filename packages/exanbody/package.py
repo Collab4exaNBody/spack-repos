@@ -13,7 +13,10 @@ class Exanbody(CMakePackage):
 
     # Versions
     version("main", branch='main')
-    version("v2.1.0",  tag='v2.1.0', preferred=True)
+    version("v2.2.0",  tag='v2.2.0', preferred=True)
+    version("v2.1.2",  tag='v2.1.2')
+    version("v2.1.1",  tag='v2.1.1')
+    version("v2.1.0",  tag='v2.1.0')
     version("v2.0.9",  tag='v2.0.9')
     version("v2.0.8",  tag='v2.0.8')
     version("v2.0.7",  tag='v2.0.7')
@@ -41,6 +44,9 @@ class Exanbody(CMakePackage):
     depends_on("onika@main", when="@main")
     
     # Versioning
+    depends_on("onika@v1.2.0", when="@v2.2.0")
+    depends_on("onika@v1.1.0", when="@v2.1.2")
+    depends_on("onika@v1.1.0", when="@v2.1.1")
     depends_on("onika@v1.1.0", when="@v2.1.0")
     depends_on("onika@v1.0.6", when="@v2.0.8")
     depends_on("onika@v1.0.5", when="@v2.0.7")
