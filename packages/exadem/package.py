@@ -12,7 +12,9 @@ class Exadem(CMakePackage):
     git = "https://github.com/Collab4exaNBody/exaDEM.git"
 
     version("main", branch='main') 
-    version("1.2.2", tag='v1.2.2', preferred=True)	
+    version("1.2.4", tag='v1.2.4', preferred=True)
+    version("1.2.3", tag='v1.2.3')
+    version("1.2.2", tag='v1.2.2')
     version("1.2.1", tag='v1.2.1')
     version("1.2.0", tag='v1.2.0')
     version("1.1.6", tag='v1.1.6')
@@ -39,6 +41,8 @@ class Exadem(CMakePackage):
     depends_on("exanbody@main", when="@main")
 
 # versioning
+    depends_on("exanbody@v2.2.0", when="@1.2.4")
+    depends_on("exanbody@v2.1.0", when="@1.2.3")
     depends_on("exanbody@v2.1.0", when="@1.2.2")
     depends_on("exanbody@v2.0.8", when="@1.2.1")
     depends_on("exanbody@v2.0.7", when="@1.2.0")
